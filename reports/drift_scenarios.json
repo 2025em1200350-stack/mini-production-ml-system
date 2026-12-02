@@ -1,0 +1,146 @@
+{
+  "S0_no_drift": {
+    "overall": "OK",
+    "mean_score": 0.2650990782998126,
+    "score_psi": 0.017,
+    "flagged": [],
+    "max_psi_feature": {
+      "feature": "__score__",
+      "psi": 0.017
+    }
+  },
+  "S1_price_increase": {
+    "overall": "ALERT",
+    "mean_score": 0.2169839491893033,
+    "score_psi": 0.1721,
+    "flagged": [
+      {
+        "feature": "MonthlyCharges",
+        "psi": 0.2495,
+        "ks_d": 0.153,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      },
+      {
+        "feature": "__score__",
+        "psi": 0.1721,
+        "ks_d": 0.1089,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      }
+    ],
+    "max_psi_feature": {
+      "feature": "MonthlyCharges",
+      "psi": 0.2495
+    }
+  },
+  "S2_acquisition_push": {
+    "overall": "ALERT",
+    "mean_score": 0.38189187969187566,
+    "score_psi": 0.2705,
+    "flagged": [
+      {
+        "feature": "tenure",
+        "psi": 0.695,
+        "ks_d": 0.4007,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      },
+      {
+        "feature": "TotalCharges",
+        "psi": 0.6146,
+        "ks_d": 0.3656,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      },
+      {
+        "feature": "__score__",
+        "psi": 0.2705,
+        "ks_d": 0.2509,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "psi": 0.0979,
+        "ks_d": 0.1035,
+        "null_rate": 0.0,
+        "unseen_rate": null,
+        "status": "ALERT"
+      },
+      {
+        "feature": "Contract",
+        "psi": 0.242,
+        "ks_d": null,
+        "null_rate": 0.0,
+        "unseen_rate": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "PaymentMethod",
+        "psi": 0.1007,
+        "ks_d": null,
+        "null_rate": 0.0,
+        "unseen_rate": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "Partner",
+        "psi": 0.1,
+        "ks_d": null,
+        "null_rate": 0.0,
+        "unseen_rate": 0.0,
+        "status": "WARN"
+      }
+    ],
+    "max_psi_feature": {
+      "feature": "tenure",
+      "psi": 0.695
+    }
+  },
+  "S3_upstream_bug": {
+    "overall": "ALERT",
+    "mean_score": 0.25219913884937895,
+    "score_psi": 0.0168,
+    "flagged": [
+      {
+        "feature": "PaymentMethod",
+        "psi": 9.4108,
+        "ks_d": null,
+        "null_rate": 0.0,
+        "unseen_rate": 0.5678,
+        "status": "ALERT"
+      },
+      {
+        "feature": "TotalCharges",
+        "psi": 0.0126,
+        "ks_d": 0.0351,
+        "null_rate": 0.3016,
+        "unseen_rate": null,
+        "status": "ALERT"
+      }
+    ],
+    "max_psi_feature": {
+      "feature": "PaymentMethod",
+      "psi": 9.4108
+    }
+  },
+  "price_shock_probe": {
+    "logreg": {
+      "before": 0.4267,
+      "fresh_rise": 0.3161,
+      "proportional": 0.3659
+    },
+    "lgbm_weighted": {
+      "before": 0.4127,
+      "fresh_rise": 0.4143,
+      "proportional": 0.4366
+    },
+    "n_fibre_customers": 613
+  }
+}

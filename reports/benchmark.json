@@ -1,0 +1,167 @@
+{
+  "hardware": {
+    "cpu": "x86_64",
+    "logical_cpus": 1,
+    "python": "3.12.3"
+  },
+  "api": {
+    "A1_predict_sequential": {
+      "client_ms": {
+        "n": 1000,
+        "mean": 7.644,
+        "p50": 7.597,
+        "p95": 7.848,
+        "p99": 8.07,
+        "max": 59.513
+      },
+      "server_ms": {
+        "n": 1000,
+        "mean": 6.606,
+        "p50": 6.55,
+        "p95": 6.76,
+        "p99": 6.93,
+        "max": 58.17
+      },
+      "requests_per_sec": 130.5,
+      "concurrency": 1
+    },
+    "A2_predict_concurrent8": {
+      "client_ms": {
+        "n": 1000,
+        "mean": 63.585,
+        "p50": 58.734,
+        "p95": 108.342,
+        "p99": 136.978,
+        "max": 161.513
+      },
+      "server_ms": {
+        "n": 1000,
+        "mean": 52.869,
+        "p50": 49.28,
+        "p95": 93.551,
+        "p99": 119.622,
+        "max": 154.69
+      },
+      "requests_per_sec": 125.5,
+      "concurrency": 8
+    },
+    "A3_batch_endpoint_100": {
+      "client_ms": {
+        "n": 200,
+        "mean": 9.934,
+        "p50": 9.663,
+        "p95": 9.932,
+        "p99": 10.289,
+        "max": 61.509
+      },
+      "server_ms": {
+        "n": 200,
+        "mean": 8.476,
+        "p50": 8.25,
+        "p95": 8.452,
+        "p99": 8.592,
+        "max": 59.99
+      },
+      "requests_per_sec": 99.4,
+      "concurrency": 1,
+      "records_per_sec": 9940.0
+    },
+    "A4_predict_lgbm_candidate": {
+      "client_ms": {
+        "n": 1000,
+        "mean": 8.042,
+        "p50": 7.96,
+        "p95": 8.318,
+        "p99": 8.567,
+        "max": 58.41
+      },
+      "server_ms": {
+        "n": 1000,
+        "mean": 6.997,
+        "p50": 6.93,
+        "p95": 7.25,
+        "p99": 7.47,
+        "max": 57.26
+      },
+      "requests_per_sec": 124.1,
+      "concurrency": 1,
+      "sources": [
+        "model"
+      ]
+    },
+    "A5_predict_fallback_mode": {
+      "client_ms": {
+        "n": 1000,
+        "mean": 2.8,
+        "p50": 2.766,
+        "p95": 2.999,
+        "p99": 3.2,
+        "max": 5.915
+      },
+      "server_ms": {
+        "n": 1000,
+        "mean": 1.798,
+        "p50": 1.78,
+        "p95": 1.99,
+        "p99": 2.19,
+        "max": 4.94
+      },
+      "requests_per_sec": 355.1,
+      "concurrency": 1,
+      "sources": [
+        "fallback"
+      ]
+    }
+  },
+  "inprocess_single_row_ms": {
+    "logistic": {
+      "n": 1000,
+      "mean": 5.28,
+      "p50": 5.074,
+      "p95": 6.441,
+      "p99": 8.969,
+      "max": 79.066
+    },
+    "lightgbm": {
+      "n": 1000,
+      "mean": 5.254,
+      "p50": 5.169,
+      "p95": 5.524,
+      "p99": 7.127,
+      "max": 10.412
+    },
+    "fallback": {
+      "n": 1000,
+      "mean": 0.144,
+      "p50": 0.135,
+      "p95": 0.17,
+      "p99": 0.188,
+      "max": 2.362
+    }
+  },
+  "batch_cli": [
+    {
+      "rows": 10000,
+      "seconds_total": 0.09,
+      "records_per_sec_total": 110630.9,
+      "records_per_sec_scoring": 299531.4
+    },
+    {
+      "rows": 100000,
+      "seconds_total": 0.731,
+      "records_per_sec_total": 136774.5,
+      "records_per_sec_scoring": 324991.5
+    },
+    {
+      "rows": 500000,
+      "seconds_total": 3.482,
+      "records_per_sec_total": 143576.3,
+      "records_per_sec_scoring": 355097.8
+    }
+  ],
+  "inprocess_stage_breakdown_ms_p50": {
+    "feature_builder": 0.629,
+    "column_transformer": 3.827,
+    "classifier": 0.066
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id_overlap_train_val": 0,
+  "id_overlap_train_test": 0,
+  "id_overlap_val_test": 0,
+  "test_rows_with_feature_twin_in_train": 14,
+  "val_rows_with_feature_twin_in_train": 13,
+  "excluded_columns": [
+    "customerID",
+    "gender",
+    "Churn"
+  ],
+  "rows": {
+    "train": 4225,
+    "val": 1409,
+    "test": 1409
+  },
+  "churn_rate": {
+    "train": 0.2653,
+    "val": 0.2654,
+    "test": 0.2654
+  },
+  "full_data_duplicate_feature_groups": 44,
+  "duplicate_groups_with_conflicting_labels": 20,
+  "max_abs_numeric_label_corr_train": 0.353
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.summary.json
+scores*.csv
+predictions.jsonl

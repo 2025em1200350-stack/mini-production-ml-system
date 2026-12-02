@@ -1,0 +1,44 @@
+{
+  "model_version": "churn-logreg-202611290739",
+  "selected_candidate": "logreg",
+  "selection_rule": "LGBM if val PR-AUC gain over LogReg > 0.01",
+  "val_pr_auc_gain_lgbm_minus_logreg": 0.0014144023329411004,
+  "threshold": 0.24,
+  "threshold_rule": "maximise expected net retention value on validation",
+  "business_assumptions": {
+    "offer_cost_usd": 60.0,
+    "offer_success": 0.3,
+    "value_horizon_months": 12
+  },
+  "train_prior": 0.26532544378698225,
+  "fallback_threshold": 0.14,
+  "probability_correction": "class-weight prior correction (logit + log(pi/(1-pi)))",
+  "input_columns": [
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "data_md5": "3b0bfab28a8101b4e4fdd08025a5c235",
+  "trained_at_utc": "2026-11-29T07:39:24+00:00",
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "train_seconds": 39.7
+}
